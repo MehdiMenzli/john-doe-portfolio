@@ -1,0 +1,95 @@
+.github-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.github-modal {
+  background: #1f2428;
+  color: #fff;
+  width: 700px;
+  border-radius: 6px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.8);
+  overflow: hidden;
+}
+
+/* HEADER */
+.github-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  border-bottom: 1px solid #333;
+}
+
+.github-modal-header h2 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: #aaa;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* BODY */
+.github-modal-body {
+  display: flex;
+  padding: 20px;
+  gap: 30px;
+}
+
+.github-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.github-avatar {
+  width: 220px;
+  border-radius: 50%;
+}
+
+.github-right {
+  flex: 2;
+  font-size: 14px;
+}
+
+.github-right p {
+  margin: 8px 0;
+  border-bottom: 1px solid #333;
+  padding-bottom: 6px;
+}
+
+.github-right a {
+  color: #4ea1ff;
+  text-decoration: none;
+}
+
+.bio {
+  line-height: 1.5;
+}
+
+/* FOOTER */
+.github-modal-footer {
+  padding: 15px 20px;
+  border-top: 1px solid #333;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.github-modal-footer button {
+  background: #6c757d;
+  border: none;
+  padding: 6px 15px;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}

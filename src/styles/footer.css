@@ -1,0 +1,62 @@
+.footer {
+  background: #212529;
+  color: #fff;
+  margin-top: 80px;
+}
+
+.footer-container {
+  width: 85%;
+  margin: auto;
+  padding: 60px 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.footer-col h4 {
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.footer-col p {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.footer-col a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-col a:hover {
+  text-decoration: underline;
+}
+
+/* Réseaux */
+.footer-socials {
+  margin-top: 15px;
+}
+
+.footer-socials i {
+  font-size: 20px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+/* Barre du bas */
+.footer-bottom {
+  background: #1a1e21;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 14px;
+}

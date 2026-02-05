@@ -1,0 +1,76 @@
+.portfolio-hero {
+  height: 300px;
+  background: url("../assets/images/banner.jpg") center / cover no-repeat;
+  position: relative;
+}
+
+.portfolio-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.portfolio-overlay h1 {
+  color: white;
+  font-size: 48px;
+  margin: 0;
+}
+
+.portfolio-overlay p {
+  color: white;
+  font-size: 22px;
+}
+
+.portfolio-container {
+  width: 85%;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.portfolio-line {
+  width: 60px;
+  height: 3px;
+  background: #0d6efd;
+  margin: 15px auto 40px;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.portfolio-card {
+  background: white;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.portfolio-card img {
+  width: 100%;
+  display: block;
+}
+
+.portfolio-card h3 {
+  margin: 15px 0 5px;
+}
+
+.portfolio-card p {
+  color: #6c757d;
+  margin-bottom: 10px;
+}
+
+.portfolio-card button {
+  margin-bottom: 20px;
+  padding: 8px 20px;
+  border: none;
+  background: #0d6efd;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
